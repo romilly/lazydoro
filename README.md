@@ -1,5 +1,9 @@
 # Lazydoro
 
+This version is now **archived**.
+
+The [New Version is here](https://github.com/romilly/tdd-lazydoro)
+
 A Pomodoro timer for lazy developers like me.
 
 ![lazy- zero](plan/images/lazy-zero-cropped.jpg)
